@@ -23,18 +23,18 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "jogger";
-  version = "2.2.0";
+  version = "2.3.0";
 
   src = fetchFromCodeberg {
     owner = "baarkerlounger";
     repo = "jogger";
     tag = finalAttrs.version;
-    hash = "sha256-75gwp8jyfQfL1cJLfD6SZmZPBIaXkIQKrPt4UIvRDf4=";
+    hash = "sha256-Fos37S+DvefTxIWxcfQgUqPtgB+YFbpMoNtBXSfojPM=";
   };
 
   cargoDeps = rustPlatform.fetchCargoVendor {
     inherit (finalAttrs) pname version src;
-    hash = "sha256-8PuhJ8fM0BowMg5VceXzIqMsS6WYPY0HtM0NY3QaUqI=";
+    hash = "sha256-5QUCPGdmFICBd5h8GRaCllkJ8XlpcvJOi4kskthfiC4=";
   };
 
   nativeBuildInputs = [
